@@ -1,0 +1,20 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "CampusPlacementManagementSystem_Terminal_507ff841"
+        },
+        {
+            "type": "java",
+            "name": "Launch Campus Placement Management System",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "CampusPlacementManagementSystem_Terminal",
+            "cwd": "${workspaceFolder}"
+        }
+    ]
+}
